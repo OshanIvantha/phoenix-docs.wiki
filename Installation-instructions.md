@@ -52,3 +52,8 @@ Disabling CORS is an in build functionality in Safari browser. Select,
 ### Chrome
 
 You will have to use an extension similar to [Allow-Control-Allow-Origin: *](https://chrome.google.com/webstore/detail/allow-control-allow-origi/nlfbmbojpeacfghkpbjhddihlkkiljbi?hl=en) in order to disable CORS.
+
+## Login
+
+Login using your ownCloud username and password.
+

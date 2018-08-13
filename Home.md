@@ -5,12 +5,12 @@
 ## Table of content
 
 * Introduction
-    * [About Phoenix](/wiki/introduction/about-phoenix.md)
-    * [Getting started](/wiki/introduction/getting-started.md)
+    * [About Phoenix](https://github.com/OshanIvantha/phoenix-docs/wiki/About-Phoenix)
+    * [Getting started](https://github.com/OshanIvantha/phoenix-docs/wiki/Getting-started)
 * Developer guide
     * [Guidelines](https://doc.owncloud.com/server/10.0/developer_manual/general/codingguidelines.html)
-    * [Project structure](/wiki/developer_guide/project-structure.md)
-    * [Making apps](/wiki/developer_guide/making-apps.md)
-    * [Vue instances](/wiki/developer_guide/vue-instances.md)
+    * [Project structure](https://github.com/OshanIvantha/phoenix-docs/wiki/Project-structure)
+    * [Making apps](https://github.com/OshanIvantha/phoenix-docs/wiki/Making-apps)
+    * [Vue instances](https://github.com/OshanIvantha/phoenix-docs/wiki/Vue-instances)
 * Apps
-    * [Files](/wiki/apps/files-app.md)
+    * [Files App](https://github.com/OshanIvantha/phoenix-docs/wiki/Files-App)

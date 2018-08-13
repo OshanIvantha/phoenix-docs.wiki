@@ -16,4 +16,3 @@
       1. [About Files App](https://github.com/OshanIvantha/phoenix-docs/wiki/About-Files-App)
       2. [Implementation highlightes](https://github.com/OshanIvantha/phoenix-docs/wiki/Implementation-highlightes)
       3. [How to test the Files App](https://github.com/OshanIvantha/phoenix-docs/wiki/How-to-test-the-Files-App)
-      4. [Files App Challenges](https://github.com/OshanIvantha/phoenix-docs/wiki/Files-App-Challenges)

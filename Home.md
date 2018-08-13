@@ -1,4 +1,4 @@
-# Phoenix
+# GSoC 2018 - Phoenix
 
 ![ownCloud logo](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/OwnCloud_logo_and_wordmark.svg/500px-OwnCloud_logo_and_wordmark.svg.png)
 

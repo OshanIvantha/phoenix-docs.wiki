@@ -1,6 +1,6 @@
-## Files App
-
 Files App provide the browsing functionality in the Phoenix client.
+
+### Structure
 
 Its file hierarchy can be identified as,
 

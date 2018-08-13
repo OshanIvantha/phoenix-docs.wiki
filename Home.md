@@ -14,5 +14,4 @@
       4. [Vue instances](https://github.com/OshanIvantha/phoenix-docs/wiki/Vue-instances)
 3. Files App
       1. [About Files App](https://github.com/OshanIvantha/phoenix-docs/wiki/About-Files-App)
-      2. [Implementation highlightes](https://github.com/OshanIvantha/phoenix-docs/wiki/Implementation-highlightes)
-      3. [How to test the Files App](https://github.com/OshanIvantha/phoenix-docs/wiki/How-to-test-the-Files-App)
+      2. [How to test the Files App](https://github.com/OshanIvantha/phoenix-docs/wiki/How-to-test-the-Files-App)

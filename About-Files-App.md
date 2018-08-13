@@ -1,4 +1,4 @@
-Files App provide the browsing functionality in the Phoenix client.
+Files App provide the browsing functionality in the Phoenix client. This is the most prominent app that is essential to be bundled with Phoenix. 
 
 ### Structure
 

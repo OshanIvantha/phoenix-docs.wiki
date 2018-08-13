@@ -57,3 +57,4 @@ You will have to use an extension similar to [Allow-Control-Allow-Origin: *](htt
 
 Login using your ownCloud username and password.
 
+![Login](https://lh3.googleusercontent.com/wcugXMX5S1NiEnxdOjPkAy6seH8E974wwXKTlU1SF7RqTuIIKCGxgtkBfGuNeuwAR9MoarV0A3p8bA=w3360-h1750-rw)

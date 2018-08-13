@@ -6,7 +6,7 @@
 
 1. Introduction
     - [About Phoenix](https://github.com/OshanIvantha/phoenix-docs/wiki/About-Phoenix)
-    - [Getting started](https://github.com/OshanIvantha/phoenix-docs/wiki/Getting-started)
+    - [Installation instructions](https://github.com/OshanIvantha/phoenix-docs/wiki/Installation-instructions)
 2. Developer guide
     - [Guidelines](https://doc.owncloud.com/server/10.0/developer_manual/general/codingguidelines.html)
     - [Project structure](https://github.com/OshanIvantha/phoenix-docs/wiki/Project-structure)

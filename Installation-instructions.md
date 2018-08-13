@@ -1,5 +1,3 @@
-# Installation instructions
-
 ## 1. Prerequisites
 
 You must have a URL to a valid instance of an ownCloud to test the Phoenix client.

@@ -15,3 +15,7 @@
 3. Files App
       1. [About Files App](https://github.com/OshanIvantha/phoenix-docs/wiki/About-Files-App)
       2. [How to test the Files App](https://github.com/OshanIvantha/phoenix-docs/wiki/How-to-test-the-Files-App)
+4. PWA
+      1. [About PWA functionalities in Phoenix](https://github.com/OshanIvantha/phoenix-docs/wiki/About-PWA-functionalities-in-Phoenix)
+      2. [Test PWA using Lighthouse tool](https://github.com/OshanIvantha/phoenix-docs/wiki/Test-PWA-using-Lighthouse-tool)
+      3. [Test PWA capabilities manually](https://github.com/OshanIvantha/phoenix-docs/wiki/Test-PWA-capabilities-manually)

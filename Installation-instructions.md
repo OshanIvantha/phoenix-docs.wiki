@@ -37,9 +37,9 @@ Each app and the main project should be built separately.
 
 ## 4. Run
 
-Go to the project root and run a PHP test server using the command `PHP -S 0.0.0.0:8300`.
+Go to the project root and run a PHP test server using the command `PHP -S localhost:4000`.
 
-You can test your client at, **0.0.0.0:8300**
+You can test your client at, **localhost:4000**
 
 **If you are using a local ownCloud instance (i.e Docker), you'll have to disable CORS in order to test the Phoenix client.**
 

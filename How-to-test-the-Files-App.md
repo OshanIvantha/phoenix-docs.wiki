@@ -12,7 +12,7 @@ Files app should be included in the **config.json** file for it to be tested.
 
 ```
 
-![Files app](https://lh5.googleusercontent.com/R2h9Z072AiN0D2-Lu3bFPM7gVyvPuzf3nLdTsZmDaNrdh3QtqJYvd0mkIvvwzYxHqdPS2plQDDtY2dJZUoJT=w3360-h1750-rw)
+![files-app](https://user-images.githubusercontent.com/14804283/44125878-9b6d8ea4-a052-11e8-9682-d71a42c7bfbb.jpg)
 
 ## Features
 - Create new directory 
@@ -20,4 +20,4 @@ Files app should be included in the **config.json** file for it to be tested.
 - Downloading
 - Moving files/directories by dragging and dropping them onto other directories/breadcrumbs
 
-![Files App features](https://lh5.googleusercontent.com/fRMVm2MvHvd6ectDT7XewVxFsbBwmqAn1tiUHVPa8nial036nnfmRpIbhALk0dhFuBmi99Kukue4Pw=w3360-h1750-rw)
+![files-app-features](https://user-images.githubusercontent.com/14804283/44125927-d509f828-a052-11e8-97d4-c1a7ccfb37db.jpg)

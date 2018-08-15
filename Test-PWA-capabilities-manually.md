@@ -8,4 +8,4 @@
 
 4. Go to Application -> Service Workers and turn on Offline mode.
 
-![Offline mode](https://lh4.googleusercontent.com/TfCa-Qqw7GI4ysTzXjSS2srW-IOk0JQ2pCgqnSXYHsMBO3HYiB38XD-CzR0h6d1EOPwpz6UIp3b1RQ=w3360-h1750-rw)
+![offline](https://user-images.githubusercontent.com/14804283/44125854-7b2d0be2-a052-11e8-832a-bdbdc7aa447d.jpg)
